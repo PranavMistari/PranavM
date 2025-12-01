@@ -1,0 +1,128 @@
+body {
+  background-color: #ffffff;
+  color: #000000;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+}
+
+/* Navigation */
+.navbar {
+  background-color: #000000;
+}
+
+.navbar-brand,
+.nav-link {
+  color: #ffffff !important;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+  letter-spacing: 0.08em;
+}
+
+.nav-link:hover {
+  text-decoration: underline;
+}
+
+/* Hero Section */
+#home {
+  background-color: #ffffff;
+}
+
+.hero-title {
+  font-size: 2.6rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+}
+
+.hero-subtitle {
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: #555555;
+}
+
+.hero-border-box {
+  border: 2px solid #000000;
+  padding: 1.5rem;
+  display: inline-block;
+  margin-top: 1.5rem;
+}
+
+.btn-outline-dark {
+  border-radius: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  font-size: 0.8rem;
+}
+
+.btn-outline-dark:hover {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+/* Section Titles */
+.section-title {
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  font-size: 0.9rem;
+  color: #888888;
+}
+
+.section-heading {
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  font-size: 1.4rem;
+  margin-bottom: 1.5rem;
+}
+
+/* Cards */
+.bw-card {
+  border-radius: 0;
+  border: 1px solid #000000;
+  background-color: #ffffff;
+}
+
+.bw-card-header {
+  border-bottom: 1px solid #000000;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  font-size: 0.8rem;
+  background-color: #000000;
+  color: #ffffff;
+}
+
+.bw-card-body {
+  font-size: 0.95rem;
+}
+
+/* Footer */
+footer {
+  border-top: 1px solid #000000;
+  padding: 1rem 0;
+  font-size: 0.85rem;
+  text-align: center;
+  color: #555555;
+}
+
+/* Small details */
+.dot-divider::before {
+  content: "•";
+  margin: 0 0.5rem;
+}
+
+/* Make everything nicely spaced */
+section {
+  padding: 4rem 0;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Contact form */
+#contactForm {
+  border: 1px solid #000000;
+  border-radius: 0;
+  background-color: #f8f8f8;
+}
